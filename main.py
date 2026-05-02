@@ -16,10 +16,10 @@ import requests, json, time, threading, os, uuid, re
 from collections import defaultdict
 
 # ================== CONFIG ==================
-TOKEN = "8159300612:AAFvWSy0QkNdLJJ4xyJKSihfMx059oxcHsQ"
+TOKEN = "8586982444:AAFAKd-1JkLYAR5E7wltYtasZKXJG19oa5s"
 ADMIN_IDS = [7430014980]  # add more admin IDs if needed
 BASE_URL = "http://185.190.142.81"
-API_KEY = "nxa_d5477b2fa66c9d58b8f3aa5b02f05f44ca547163"
+API_KEY = "nxa_b5c11fefb9d04913f537aafa5d5df18b6c4aff0c"
 
 CREDIT_PER_NUMBER = 1  # cost per number
 
